@@ -8,11 +8,16 @@
 </head>
 <body>
     <div id="app"></div>
-    <div id="showTotaltime"></div>
-    <div id="showTotaltime"></div>
-    <button onclick="startAndStopTimer"></button>
-    <button onclick="saveLaptime"></button>
-    
+    <div class="wrap">
+    <div id="showTotalTime">0:0:0</div>
+    <div id="showLapTimes"></div>
+    <div class="buttons"></div>
+    <button onclick="startTimer()">START</button>
+    <button onclick="pauseTimer()"></button>
+    <button onclick="saveLaptime()"></button>
+    <button onclick="pauseTimer()"></button>
+    <button onclick="resetTimer()"></button>
+    </div>
 <script src="script.js"></script>
 </body>
 </html>
