@@ -7,16 +7,15 @@
     <link src="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="app"></div>
     <div class="wrap">
-    <div id="showTotalTime">0:0:0</div>
-    <div id="showLapTimes"></div>
+    <div id="showTotalTime">00:00:00</div>
+    <div id="showLapTime">smol : 00:00:00</div>
     <div class="buttons"></div>
-    <button onclick="startTimer()">START</button>
-    <button onclick="pauseTimer()"></button>
-    <button onclick="saveLaptime()"></button>
-    <button onclick="pauseTimer()"></button>
-    <button onclick="resetTimer()"></button>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="saveLaptime()">Interval</button>
+    <button onclick="resetTimer()">Reset</button>
+    <div id="recordedTimes" class=""></div>
     </div>
 <script src="script.js"></script>
 </body>
